@@ -1,0 +1,9 @@
+streamlit
+pymupdf
+pytesseract
+transformers
+nltk
+spacy
+langchain
+openai
+pillow
